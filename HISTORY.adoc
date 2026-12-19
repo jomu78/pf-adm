@@ -1,5 +1,11 @@
 = pf-adm History
 
+== 0.5.2 - 2026-12-19
+
+* chore(deps): Update to SpringBoot 4.1.4
+* chore(deps): Update to Primefaces 15.0.22
+* chore(deps): Update to OmniFaces 5.5.9
+
 == 0.5.1 - 2026-11-26
 
 * chore(deps): Update to SpringBoot 4.1.3
